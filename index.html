@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#10243a"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Zabıta Pro">
+  <meta name="description" content="Zabıta ekipleri için görev, tutanak, denetim ve mevzuat prototipi.">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/icon-192.png"><link rel="stylesheet" href="styles.css">
+  <title>Zabıta Pro</title>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar"><div class="brandmark">✦</div><div><strong>ZABITA PRO</strong><small>Ekip yönetimi ve saha işlemleri</small></div><span id="roleBadge" class="role-badge"></span></header>
+    <main id="main" class="main"></main>
+    <nav id="nav" class="nav hidden" aria-label="Ana menü">
+      <button data-page="home" class="active"><span>⌂</span>Ana sayfa</button><button data-page="tasks"><span>☷</span>Görev</button><button data-page="reports"><span>▤</span>Tutanak</button><button data-page="audit"><span>✓</span>Denetim</button><button data-page="law"><span>§</span>Mevzuat</button>
+    </nav>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body></html>
